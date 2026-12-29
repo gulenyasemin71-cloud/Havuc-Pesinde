@@ -42,8 +42,6 @@ project/assembly_name="2D-Platformer-Starter"
 
 [editor]
 
-movie_writer/movie_file="res://Scripts/oyun_kaydi.ogv"
-movie_writer/disable_vsync=true
 
 [editor_plugins]
 
