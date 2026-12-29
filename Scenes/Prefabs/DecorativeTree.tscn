@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/olive-tree.png" id="tree"]
+
+[sub_resource type="AtlasTexture" id="cutout"]
+atlas = ExtResource("tree")
+region = Rect2(168, 130, 917, 971)
+filter_clip = true
+
+[node name="Tree" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+self_modulate = Color(1, 1, 1, 0.5)
+position = Vector2(0, -130)
+scale = Vector2(0.2677651905, 0.2677651905)
+texture = SubResource("cutout")

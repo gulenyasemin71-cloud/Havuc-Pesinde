@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Scenes/Prefabs/LevelFinishDoor.tscn" id="base"]
+[ext_resource type="Script" path="res://Scripts/StoryDoor.gd" id="story"]
+
+[node name="LevelFinishDoor" instance=ExtResource("base")]
+script = ExtResource("story")

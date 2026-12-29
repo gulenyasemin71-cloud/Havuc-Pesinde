@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/ForestPanorama.gd" id="panorama"]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/pastel-forest-level1.png" id="forest"]
+
+[node name="PastelForestBackground" type="Node2D"]
+script = ExtResource("panorama")
+z_index = -100
+
+[node name="Image" type="Sprite2D" parent="."]
+texture_repeat = 3
+position = Vector2(0, -64)
+scale = Vector2(1.06077348066298, 1.06077348066298)
+texture = ExtResource("forest")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2413.33333333333, 724)

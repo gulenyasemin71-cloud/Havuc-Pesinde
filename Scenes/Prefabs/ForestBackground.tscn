@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/blue-sky-forest.png" id="forest"]
+
+[node name="ForestBackground" type="Node2D"]
+z_index = -10
+
+[node name="Sky" type="ColorRect" parent="."]
+offset_right = 3650.37
+offset_bottom = 800.0
+mouse_filter = 2
+color = Color(0.65, 0.83, 0.96, 1)
+
+[node name="Image" type="Sprite2D" parent="."]
+visible = false
+self_modulate = Color(1, 1, 1, 0.65)
+texture_repeat = 2
+position = Vector2(0, -80)
+scale = Vector2(0.82962963, 0.82962963)
+texture = ExtResource("forest")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4400, 809)
+
+[node name="BelowGround" type="ColorRect" parent="."]
+visible = false
+offset_top = 591.17
+offset_right = 3650.37
+offset_bottom = 800.0
+mouse_filter = 2
+color = Color(0.64705884, 0.72156864, 0.43529412, 0.65)

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bfmh3fm2de78o"]
+
+[ext_resource type="Script" uid="uid://cucxl5dsdevya" path="res://Scripts/Coin.gd" id="1_hh4vd"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/CarrotTexture.tres" id="2_cukgg"]
+
+[node name="Coin" type="Area2D"]
+script = ExtResource("1_hh4vd")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.05904059040590406, 0.05904059040590406)
+texture = ExtResource("2_cukgg")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-12, -24, 8, -24, 13, -7, 13, 21, 7, 25, -5, 9, -13, -6)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

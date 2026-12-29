@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Scenes/Prefabs/Enemy.tscn" id="base"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/sansar.png" id="image"]
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{
+"frames": [{"duration": 1.0, "texture": ExtResource("image")}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("image")}],
+"loop": true,
+"name": &"Walk",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="body_shape"]
+size = Vector2(102, 56)
+
+[node name="Sansar" instance=ExtResource("base")]
+
+[node name="AnimatedSprite2D" parent="." index="0"]
+position = Vector2(0, -30)
+scale = Vector2(-0.085, 0.085)
+offset = Vector2(230, 0)
+sprite_frames = SubResource("frames")
+animation = &"Walk"
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2(4, -28)
+shape = SubResource("body_shape")
+
+[node name="LedgeCheck" parent="." index="2"]
+position = Vector2(60, -8)
+
+[node name="CollisionShape2D" parent="Hitbox" index="0"]
+position = Vector2(4, -28)
+shape = SubResource("body_shape")

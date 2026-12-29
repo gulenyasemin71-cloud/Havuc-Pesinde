@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bb7nrvrj3xhl3"]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/frozen-grotto-day3.png" id="forest"]
+[ext_resource type="Script" uid="uid://fu8mn0hbexho" path="res://Scripts/ForestPanorama.gd" id="panorama"]
+
+[node name="3günarkaplan" type="Node2D" unique_id=145176145]
+z_index = -100
+script = ExtResource("panorama")
+
+[node name="Image" type="Sprite2D" parent="." unique_id=709776087]
+texture_repeat = 3
+position = Vector2(0, -64)
+scale = Vector2(1.0607735, 1.0607735)
+texture = ExtResource("forest")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3258, 724)
