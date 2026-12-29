@@ -1,19 +1,24 @@
 [remap]
 
+
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cmryd0hyxnimd"
-path="res://.godot/imported/tavşan.png-fc1fe81a401f70d23fd526243d5822f8.ctex"
+path="res://.godot/imported/rabbit.png-fc1fe81a401f70d23fd526243d5822f8.ctex"
 metadata={
 "vram_texture": false
 }
 
+
 [deps]
 
-source_file="res://Assets/Spritesheet/tavşan.png"
-dest_files=["res://.godot/imported/tavşan.png-fc1fe81a401f70d23fd526243d5822f8.ctex"]
+
+source_file="res://Assets/Spritesheet/rabbit.png"
+dest_files=["res://.godot/imported/rabbit.png-fc1fe81a401f70d23fd526243d5822f8.ctex"]
+
 
 [params]
+
 
 compress/mode=0
 compress/high_quality=false
@@ -34,7 +39,3 @@ process/channel_remap/alpha=3
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false
-process/hdr_as_srgb=false
-process/hdr_clamp_exposure=false
-process/size_limit=0
-detect_3d/compress_to=1
