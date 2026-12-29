@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://w7m6tehvvy3g"]
 
 [ext_resource type="Script" path="res://Scripts/DoubleJumpPlayer.gd" id="1_qt7d6"]
-[ext_resource type="Texture2D" uid="uid://cmryd0hyxnimd" path="res://Assets/Spritesheet/tavşan.png" id="rabbit_sheet"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/rabbit.png" id="rabbit_sheet"]
 
 [sub_resource type="AtlasTexture" id="rabbit_walk_1"]
 atlas = ExtResource("rabbit_sheet")
