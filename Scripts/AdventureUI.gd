@@ -69,7 +69,7 @@ static func texture(path: String, minimum: Vector2 = Vector2(72, 72)) -> Texture
 	return node
 
 static func rabbit(minimum: Vector2 = Vector2(210, 210)) -> TextureRect:
-	var node = texture("res://Assets/Spritesheet/tavşan.png", minimum)
+	var node = texture("res://Assets/Spritesheet/rabbit.png", minimum)
 	var atlas = AtlasTexture.new()
 	atlas.atlas = node.texture
 	atlas.region = Rect2(0, 0, 128, 128)
