@@ -1,0 +1,15 @@
+{
+  "method": "built-in image_gen",
+  "assets": [
+    {
+      "theme": "alpine",
+      "saved_path": "/Users/yasemingulen/Downloads/programlamatavsan/Assets/Textures/alpine-mountain-day2.png",
+      "prompt": "Use case: illustration-story. Asset type: an original panoramic painted backdrop for a friendly 2D side-scrolling rabbit platform game. Create one wide landscape image, approximately 3:1. Scene: a clear high-altitude alpine valley with layered rocky mountains and small snow caps, distant misty peaks, pale warm sky, sparse alpine pine trees and low meadow grasses. Soft watercolor/gouache storybook texture with organic brushwork and rounded shapes, charming and hand-painted. Late afternoon warm peach light on ochre and slate-gray rock, muted sage alpine greenery. Strongly recognizable MOUNTAIN environment, not a dense forest. Broad low-detail open middle and lower third for game characters and platforms; distant landscape only, no playable platforms or foreground obstacles. Horizontal side-scrolling composition, no central tunnel, no strong converging perspective, evenly detailed near both left and right edges for pleasant mirrored repetition. No people, no animals, no words, no letters, no numbers, no UI, no logos, no border. Fully opaque finished game background. Avoid geometric vector triangles or flat polygon mountains; painted natural rocky shapes."
+    },
+    {
+      "theme": "ice_cave",
+      "saved_path": "/Users/yasemingulen/Downloads/programlamatavsan/Assets/Textures/frozen-grotto-day3.png",
+      "prompt": "Use case: illustration-story. Asset type: an original panoramic painted backdrop for a friendly 2D side-scrolling rabbit platform game. Create one wide landscape image, approximately 3:1. Scene: a quiet enormous frozen grotto inside a winter mountain, richly layered blue-violet cavern walls, frosted rock arches high above, small hanging icicles at the upper edge, pale turquoise crystals near the distant edges and a subtle lavender glow. Soft watercolor/gouache storybook texture, organic painterly detail, gentle and inviting rather than frightening. The mood is cold twilight winter shelter; deep navy, muted violet, icy turquoise and pale frosty highlights. This must be clearly a CAVE INTERIOR, not a forest, with NO trees, no open green meadow, no outdoor horizon. Broad low-detail middle and lower area reserved for 2D game characters and added platforms; no playable ledges or foreground obstacles. Horizontal side-scrolling framing, no vanishing-point tunnel; equally balanced left and right margins for mirrored repetition. No people, no animals, no text, no UI, no logos, no border. Fully opaque finished game background."
+    }
+  ]
+}
